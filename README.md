@@ -21,18 +21,19 @@ The results are visualized in an interactive web-based dashboard built using Plo
 ---
 
 ## Repository Structure
-
+```
 ├─ data/
-│ └─ Data1.geojson # Main dataset used in the visualization
+│  └─ Data1.geojson              # Main dataset used in the visualization
 │
 ├─ paper/
-│ ├─ IVI_Tobias_Lauber.docx # Project report
-│ └─ IVI_Tobias_Lauber.pdf # Project report as PDF
+│  ├─ IVI_Tobias_Lauber.docx     # Project report
+│  └─ IVI_Tobias_Lauber.pdf      # Project report as PDF
 │
-├─ IVI_Tobias_Lauber.ipynb # Final notebook including visualization
-├─ DataWrangling.ipynb # Preprocessing and exploration notebook
-├─ README.md # Project documentation (this file)
-└─ requirements.txt # List of required Python packages
+├─ IVI_Tobias_Lauber.ipynb       # Final notebook including visualization
+├─ DataWrangling.ipynb           # Preprocessing and exploration notebook
+├─ README.md                     # Project documentation (this file)
+└─ requirements.txt              # List of required Python packages
+```
 
 
 
