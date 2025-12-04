@@ -26,7 +26,7 @@ The results are visualized in an interactive web-based dashboard built using Plo
 │ └─ Data1.geojson # Main dataset used in the visualization
 │
 ├─ paper/
-│ ├─ IVI_Tobias_Lauber.docx # Project report (German)
+│ ├─ IVI_Tobias_Lauber.docx # Project report
 │ └─ IVI_Tobias_Lauber.pdf # Project report as PDF
 │
 ├─ IVI_Tobias_Lauber.ipynb # Final notebook including visualization
@@ -59,22 +59,21 @@ The dashboard will automatically start using Dash:
 app.run(debug=True, use_reloader=False, open_browser=True)
 ```
 
-After execution, your default browser will open automatically.
+After execution, open the dashboard clicking on the link below the visualization:
 
-Default URL:
-http://127.0.0.1:8050/
+**Default URL:** http://127.0.0.1:8050/
 
-If the browser does not open automatically, copy-paste the URL shown in the console.
+---
 
-Data Source
+## Data Source
 
-The traffic measurement data comes from official road counters in the Canton of Thurgau, Switzerland.
-Each entry represents:
+The traffic measurement data is provided by the Canton of Thurgau, Switzerland, and made publicly available on the Swiss Open Government Data platform:
 
-A specific road measurement station
+https://opendata.swiss/de/dataset/verkehrszahldaten-motorisierter-individualverkehr1
 
-The number of passing vehicles per hour
+Each record in the dataset represents:
 
-Direction-specific counts (later combined)
-
-The geometry (longitude/latitude) is directly taken from the GeoJSON location data.
+- A specific roadside traffic measurement station
+- The number of passing vehicles per hour
+- Separate counts for each driving direction (later combined)
+- Accurate geographic coordinates derived from GeoJSON station locations
