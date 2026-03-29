@@ -61,7 +61,7 @@ The dashboard will automatically start using Dash:
 app.run(debug=True, use_reloader=False, open_browser=True)
 ```
 
-After execution, open the dashboard clicking on the link below the visualization:
+After execution, open the dashboard clicking on the link that is shown below the visualization:
 
 **Default URL:** http://127.0.0.1:8050/
 
